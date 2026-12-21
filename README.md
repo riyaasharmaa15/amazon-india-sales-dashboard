@@ -43,6 +43,6 @@ The project covers:
 The dashboard provides an overview of sales, profit, products, orders, payment methods, fulfilment, and geographical performance. These insights can support better business decisions.
 
 ## Project Files
-- [Excel Dashboard](dashboard/Amazon_Sales_Dashboard.xlsx)
+- [Excel Dashboard](dashboard/Amazon%20Sales%20Data%20India.xlsx)
 - [Dashboard Screenshots](screenshots/)
 - [Original Dataset](data/)
